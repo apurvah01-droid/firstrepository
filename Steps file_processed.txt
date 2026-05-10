@@ -1,0 +1,18 @@
+https://github.com/apurvah01-droid/firstrepository.git
+
+git config --list
+git config --global user.name "apurvah01-droid"
+git config --global user.email "apurvah01@gmail.com"
+
+how to add files in reposioty
+
+1. git init  ------ for initlzalized
+2. git status  ---- to check the sttaus
+
+tracked
+untracked
+modified
+deleted
+rename
+
+3. git add "your file name.ext"  ------------------to add file 
